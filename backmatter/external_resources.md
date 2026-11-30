@@ -16,7 +16,6 @@ numbering: false
  - [Spatial Thoughts - Geospatial Python Tutorials](https://www.geopythontutorials.com/introduction.html)
  - [Introduction to Earth Data Science Textbook](https://earthdatascience.org/courses/intro-to-earth-data-science/)
  - [Intermediate Earth Data Science Textbook](https://earthdatascience.org/courses/use-data-open-source-python/)
- <!-- - [GIS with AI: A Practical Guide to Claude Code](https://jo-wilkin.github.io/gis-ai-manual/) -->
  - [An Introduction to the Google Earth Engine Python API](https://developers.google.com/earth-engine/tutorials/community/intro-to-python-api)
  - [Digital Earth Africa](https://docs.digitalearthafrica.org/en/latest/sandbox/index.html)
    - [Frequently Used Code](https://docs.digitalearthafrica.org/en/latest/sandbox/notebooks/Frequently_used_code/index.html)
@@ -106,4 +105,3 @@ Some of these data sources require creating an account, but all are free to acce
    - [MIDAS Open Data for UK meteorological stations](https://archive.ceda.ac.uk/tools/midas_stations) - Be sure to filter by "MIDAS Open Stations".
    - [UK Met Office Monthly met station data](https://www.metoffice.gov.uk/research/climate/maps-and-data/historic-station-data) - More limited datasets available but very easy to use.
    - [NCEI NOAA Climatology Network daily](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily) - search for daily data from globally available stations. 
-   <!-- - [NCEI NOAA Integraded Surface Database (ISD)](https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database) - another global collation for hourly and daily data. -->

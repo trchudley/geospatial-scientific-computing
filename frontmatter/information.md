@@ -41,22 +41,6 @@ The assessment will be graded against the standard School of Geographical Scienc
 
 Detailed final assessment documentation, alongside the assessment submission point, can be found on the [course Blackboard page](https://www.ole.bris.ac.uk/ultra/courses/_269813_1/outline) (UoB students only).
 
-<!-- ## Weekly Lesson Plan
-
-| Week | w/c | Topic |
-| - | - | - |
-| 1 | 2026-09-21 | [Basic Python](../week/01/) |
-| 2 | 2026-09-28 | [Scientific Python](../week/02/) |
-| 3 | 2026-10-05 | [Vector Data](../week/03/) |
-| 4 | 2026-10-12 | [Raster Data]((../week/04/)) |
-| 5 | 2026-10-19 | [Optical Satellite Data]((../week/05/)) |
-| 6 | 2026-10-26 | [_Consolidation Week / Formative Task_](../week/06/) |
-| 7 | 2026-11-02 | [Spatiotemporal Analyis](../week/07/) |
-| 8 | 2026-11-09 | [Google Earth Engine](../week/08/) |
-| 9 | 2026-11-16 | [Version Control]((../week/09/)) |
-| 10 | 2026-11-23 | [Final Project I](../week/10/) |
-| 11 | 2026-11-30 | [Final Project II](../week/10/) | -->
-
 ## AI Policy
 
 Large Language Models (LLMs, such as ChatGPT, Claude, GitHub CoPilot, etc.) are now a standard part of professional geospatial programming: banning the use of AI in this course would not be helpful or realistic as to how you will interact with code in the future. As such, this course permits AI use **for specific purposes relating to coding**, such as code suggestion and debugging.

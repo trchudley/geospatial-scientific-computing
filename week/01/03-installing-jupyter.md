@@ -79,8 +79,6 @@ Installing Jupyter only needs to be done once!
 
 The modern way that data scientists tend to interact with Python is through something called _Jupyter Notebooks_. These are mixed-media documents of text and code that allow you to annotate and iterate code production. If you want an example of what one looks like, then look no further than this website - most of the pages displaying code here are actually Jupyter Notebooks!
 
-<!-- Jupyter Lab, the software in wihch you make your Notebook, can be installed via `conda`. It is recommended to do this in either your `base` environment or a purpose built environment (e.g. `jupyter-env`). This is because you don’t want other packages creating conflicts with Jupyter.  -->
-
 To make things simple for this course, we can install Jupyter in our `gsc` environment by running the following in our terminal:
 
 ```bash
