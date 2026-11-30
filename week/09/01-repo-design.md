@@ -131,12 +131,6 @@ You can have different parts of a repository under different licenses. For insta
 
 ### Environment/Requirements file
 
-<!-- ORIGINAL:
-`environment.yml` or `requirements.txt`. 
-
-NB: show an example of what both might look like, with dependencies as `rioxarray`, `geopandas`, `matplotlib`. Explain the `environment.yml` is the appropriate choice for conda, so will be our preferred option here.
--->
-
 Someone running your code needs to install the same Python packages you used. Rather than simply listing these in a `README.md`, we can provide a file that a package manager can read to recreate the environment automatically. 
 
 As we have been using `conda` to manage our environments throughout this course, an `environment.yml` will be our preferred option. An `environment.yml` file is read by `conda` (or `mamba`). It specifies the name of the environment, which channels to download packages from, and the packages themselves (including Python itself):

@@ -32,27 +32,3 @@ After this session, you should be able to
 <span style="font-size: 85%;">
 Some content from this session builds upon CC-BY 4.0 content written by others. Elements of the geopandas operational introductions are taken from <a href="https://pythongis.org/index.html">Tenkanen <i>et al.</i></a>.
 </span>
-
-
-<!-- ---
-
-#### draft planning notes
-
-3. Vector I: Geopandas, CRS, Projections
-   1. Vector data reminder: CRS, EPSG, coordinate etc.
-   2. Geometries and shapely
-      1. Point, linestring, polygon
-   3. Geopandas
-      1. Reading data
-      2. area, length, centroid, buffer etc
-      3. Plotting
-   4. Managing projections and CRS
-   5. Some sort of Geopandas data analysis - spatial joins? csv to geospatial data
-
-Exercise: find largest cities, buffer rivers, count schools within admin areas, etc.
-
- - What is Vector data
- - GeoPandas
- - CRS, Projections/Transformations - https://uwgda-jupyterbook.readthedocs.io/en/latest/modules/04_Vector1_Geopandas_CRS_Proj/04_Vector1_Tissot_MapDistortion_demo.html
- - Basic geometry (points, lines, polygons)
- - Advanced topics: geometry operations (intersect, joins, buffer, intersect, union, etc) -->

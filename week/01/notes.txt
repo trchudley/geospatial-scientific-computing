@@ -1,0 +1,39 @@
+ <!-- - https://fabienmaussion.info/intro_to_programming/
+ - https://fabienmaussion.info/scientific_programming/welcome.html -->
+
+
+<!-- 
+
+---
+
+## draft planning notes
+
+Concepts
+ - What Python is
+ - Scripts vs notebooks
+ - Cells
+ - Running code
+ - Reading error messages
+Variables
+ - integers
+ - floats
+ - strings
+ - booleans
+Data structures
+ - lists
+ - tuples
+ - dictionaries
+ - sets
+Control flow
+ - if/else
+ - for loops
+ - while loops
+ - enumerate()
+ - zip()
+Functions
+ - calling functions (simple example using `math`)
+ - keyword arguments
+ - writing simple functions
+ - docstrings and help()
+
+-->

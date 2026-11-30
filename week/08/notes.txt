@@ -1,0 +1,19 @@
+<!-- 
+---
+
+#### draft planning notes
+
+ - Concepts: cloud computing
+ - Logging in
+ - Image, ImageCollection, Featurecollection
+ - Datasets: Landsat, Sentinel-2, MODIS, ERA-5, etc.
+ - Filtering by date, cloud cover, bounds
+ - Reductions: median composite, etc.
+ - NDVI
+ - Exporting to Drive, geotiff, etc.
+ - Visualisation: map widget
+ - More advanced: GEECLiMT
+
+Exercises: 
+ - construct median normalised difference map over area of interest
+ - construct map of change over area of interest -->

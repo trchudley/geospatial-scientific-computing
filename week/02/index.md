@@ -45,33 +45,3 @@ After this session, you should be able to
 <span style="font-size: 85%;">
 Some content from this session builds upon CC-BY 4.0 content written by others. Elements of the `numpy` and `matplotlib` material are taken from <a href="https://foundations.projectpythia.org/">Project Pythia</a> and <a href="https://pythongis.org/index.html">Tenkanen <i>et al.</i></a>.
 </span>
-
-
-<!-- 
----
-
-#### draft planning notes 
-
-1. Core Python Modules: Numpy, Pandas, and Matplotlib
-   1. Numpy
-      1. Arrays, dtype, shape, indexing, slicing, booling indexing, broadcasting, opeations (mean, median, std, sum, min, max, nan)
-   2. Plotting
-      1. Matplotlib scatter, histogram, line, bar, imshow
-      2. Controlling plot looks
-      3. Colormaps
-   3. Pandas
-      1. DataFrame, series, reading csv, selecting commons, filtering rows, sorting, groupby
-      2. Temporal averaging etc.
-   4. Scipy?
-      1. Statistics etc.?
-
-Exercises:
- - Analyse provided data: e.g. climate data, mauna loa CO2 record
-
-## Sections
-
-1. Scientific Packages
-2. Pandas
-3. [Plotting](plotting.ipynb)
-
- -->

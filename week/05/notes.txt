@@ -1,0 +1,20 @@
+<!-- ---
+#### draft planning notes
+
+NEED TO SPLIT THESE OUT
+
+
+ - mathematical operations:
+   - Focal operations: slope, hillshade, smoothing, etc.
+   - Local operations: decision trees?
+   - Global operations: average stats, etc.
+
+
+ - sampling raster data
+   - Zonal statistic
+   - Point sampling (through time?)
+   - rasterisizing and vectorising data?
+ - Downloading data?
+
+ - rasterisating and vectorisation
+ - band maths? -->

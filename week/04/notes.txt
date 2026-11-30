@@ -1,0 +1,28 @@
+<!-- ---
+
+#### draft planning notes
+
+ - Raster fundamentals:
+ - Landsat programme
+ - xarray and rioxarray
+   - Reading data
+   - pixels, resolution, extent, CRS, nodata
+ - reprojection
+ - clipping/masking
+ - mathematical operations:
+   - Focal operations: slope, hillshade, smoothing, etc.
+   - Local operations: decision trees?
+   - Global operations: average stats, etc.
+   - NOT ZONAL OPERATIONS - SAVE FOR LATER
+ - USE DEMS AS AN EXAMPLE? KEEP THINGS SIMPLE. 1D...
+ - downloading data?
+
+
+
+- 4. Raster I: (rio)xarray, repojection, indices
+   1. Raster and NDim data
+   2. xarray and rioxarray
+   3. Managing projections
+
+
+ - Exercises: download data, preprocess, etc. -->

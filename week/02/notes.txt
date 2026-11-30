@@ -1,0 +1,28 @@
+<!-- 
+---
+
+#### draft planning notes 
+
+1. Core Python Modules: Numpy, Pandas, and Matplotlib
+   1. Numpy
+      1. Arrays, dtype, shape, indexing, slicing, booling indexing, broadcasting, opeations (mean, median, std, sum, min, max, nan)
+   2. Plotting
+      1. Matplotlib scatter, histogram, line, bar, imshow
+      2. Controlling plot looks
+      3. Colormaps
+   3. Pandas
+      1. DataFrame, series, reading csv, selecting commons, filtering rows, sorting, groupby
+      2. Temporal averaging etc.
+   4. Scipy?
+      1. Statistics etc.?
+
+Exercises:
+ - Analyse provided data: e.g. climate data, mauna loa CO2 record
+
+## Sections
+
+1. Scientific Packages
+2. Pandas
+3. [Plotting](plotting.ipynb)
+
+ -->
